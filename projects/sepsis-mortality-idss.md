@@ -2,6 +2,8 @@
 
 A collaborative project for the Processes of Intelligent Data Analysis course at Universitat Politècnica de Catalunya (UPC). The team built a web prototype that combines hospital mortality prediction for ICU patients with sepsis, exploratory patient profiling and contextual explanations. It was developed for coursework and has not been clinically validated.
 
+[Project repository](https://github.com/pabloaviles21/sepsis-mortality-idss)
+
 ## Method
 
 - The preprocessing workflow examined missing values and used k-nearest-neighbour imputation. Exploratory analysis used interquartile-range and z-score rules to review outliers.

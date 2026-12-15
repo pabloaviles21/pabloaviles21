@@ -2,6 +2,8 @@
 
 NEST (NSMP Endometrial Stratification Tool) is a collaborative research prototype for exploring recurrence and survival in endometrial cancer, with a focus on the No Specific Molecular Profile subgroup. We developed it for the **Hack the Uterus!** challenge at UPC's [#bitsxlaMarató 2025 hackathon](https://www.fib.upc.edu/en/news/hackathon-bitsxlamarato-2025).
 
+[Project repository](https://github.com/pabloaviles21/nest-endometrial-risk-calculator)
+
 ## Method
 
 - We standardised clinical fields, used nearest-neighbour imputation for selected missing values and explored patient profiles with K-means.
